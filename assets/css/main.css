@@ -392,6 +392,43 @@ html[lang^="ja"] .contact-name {
   font-family: "Noto Sans JP", sans-serif;
 }
 
+/* Chinese and Korean pages: the serif body font has no CJK glyphs, so point
+   those scripts at the platform's sans-serif CJK fonts instead of the default
+   serif fallback. Simplified Chinese first, then Traditional Chinese locales. */
+html[lang^="zh"] body,
+html[lang^="zh"] .site-description,
+html[lang^="zh"] .project-card__title,
+html[lang^="zh"] .subproject-card__title,
+html[lang^="zh"] .contact-name {
+  font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", "Noto Sans SC", sans-serif;
+}
+
+html[lang^="zh-TW"] body,
+html[lang^="zh-TW"] .site-description,
+html[lang^="zh-TW"] .project-card__title,
+html[lang^="zh-TW"] .subproject-card__title,
+html[lang^="zh-TW"] .contact-name,
+html[lang^="zh-HK"] body,
+html[lang^="zh-HK"] .site-description,
+html[lang^="zh-HK"] .project-card__title,
+html[lang^="zh-HK"] .subproject-card__title,
+html[lang^="zh-HK"] .contact-name,
+html[lang^="zh-Hant"] body,
+html[lang^="zh-Hant"] .site-description,
+html[lang^="zh-Hant"] .project-card__title,
+html[lang^="zh-Hant"] .subproject-card__title,
+html[lang^="zh-Hant"] .contact-name {
+  font-family: "PingFang TC", "Microsoft JhengHei", "Noto Sans CJK TC", "Noto Sans TC", sans-serif;
+}
+
+html[lang^="ko"] body,
+html[lang^="ko"] .site-description,
+html[lang^="ko"] .project-card__title,
+html[lang^="ko"] .subproject-card__title,
+html[lang^="ko"] .contact-name {
+  font-family: "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans CJK KR", "Noto Sans KR", sans-serif;
+}
+
 @media (min-width: 40.06rem) {
   .project-group + .project-group {
     margin-top: var(--space-md);
